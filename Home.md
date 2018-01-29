@@ -1,1 +1,3 @@
 Welcome to the Site-web-AGBS wiki!
+
+Mon projet consiste a creer un site web dynamique pour le compte de la société AGBS (Africa Global Business and Services). AGBS est une société qui concentre ses activités sur l'achat et la vente de matériels et de services...
