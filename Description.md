@@ -1,3 +1,3 @@
 Mon projet consiste a creer un site web dynamique pour le compte de la société AGBS (Africa Global Business and Services).
 AGBS est une société qui concentre ses activités sur l'achat et la vente de matériels et de services...
-Comme son nom l'indique, l'AGBS touche dans un peu partout, sur l'immobilier,les transports,les multimédias etc...Donc pour pouvoir tout cela cette société a besoin d'une plate forme pour pouvoir faciliter la gestion de l'ensemble de ses activités et puis aussi de pouvoir s'ouvrir des perspectives comme on le sait l'internet d'aujourd'hui n'a pas de frontières. 
+Comme son nom l'indique, l'AGBS touche dans un peu partout, sur l'immobilier,les transports,les multimédias etc...Donc pour pouvoir gerer tout cela cette société a besoin d'une plate forme pour pouvoir faciliter la gestion de l'ensemble de ses activités et puis aussi de pouvoir s'ouvrir des perspectives comme on le sait l'internet d'aujourd'hui n'a pas de frontières. 
